@@ -156,8 +156,8 @@ This lab shows:
 ---
 
 **Author:**  
-[Your Name] — Cybersecurity Professional  
-[LinkedIn](your-link) | [GitHub](your-link)
+Salah — Cybersecurity Professional  
+(https://www.linkedin.com/in/salah-al-gerafi/) |
 
 ---
 
